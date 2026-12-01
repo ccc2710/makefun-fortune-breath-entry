@@ -1,6 +1,6 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
-// A fortune that arrives in one breath — and one lost jacket.
+// Lost things turn up when you stop looking — check the jacket.
 const entryLine =
   "You will find what you lost the moment you stop looking — probably in the jacket you already checked twice.";
 
