@@ -1,15 +1,16 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
+// A fortune that arrives in one breath — and one lost jacket.
 const entryLine =
   "You will find what you lost the moment you stop looking — probably in the jacket you already checked twice.";
 
 const targets = ["/output/entry.txt", "output/entry.txt"];
 
-for (const target of targets) {
-  const folder = target.slice(0, target.lastIndexOf("/")) || ".";
-  mkdirSync(folder, { recursive: true });
-  writeFileSync(target, entryLine + "\n", "utf8");
+for (const dest of targets) {
+  const dir = dest.slice(0, dest.lastIndexOf("/")) || ".";
+  mkdirSync(dir, { recursive: true });
+  writeFileSync(dest, entryLine + "\n", "utf8");
 }
 
 console.log(entryLine);
-console.log(`Wrote the entry to ${targets.length} places.`);
+console.log(`Entry saved to ${targets.length} places (${entryLine.length} characters).`);
